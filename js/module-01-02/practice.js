@@ -734,14 +734,17 @@
   Після версії з if...else перепиши повернення результату через тернарний
   оператор.
   */
-
-  function getNumberType(number) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
+  // function getNumberType(number) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   if (number % 2 === 0) {
+  //     return 'Even';
+  //   } else {
+  //     return 'Odd';
+  //   }
+  // }
   // console.log(getNumberType(10)); // "Even"
-  // console.log(getNumberType(7));  // "Odd"
-  // console.log(getNumberType(0));  // "Even"
+  // console.log(getNumberType(7)); // "Odd"
+  // console.log(getNumberType(0)); // "Even"
 }
 
 {
@@ -760,14 +763,19 @@
   Не використовуй Math.max(), адже мета завдання — попрактикувати
   розгалуження.
   */
-
-  function getLargerNumber(a, b) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
+  // function getLargerNumber(a, b) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   if (a > b) {
+  //     return a;
+  //   } else if (b > a) {
+  //     return b;
+  //   } else {
+  //     return 'Number are equal';
+  //   }
+  // }
   // console.log(getLargerNumber(10, 7)); // 10
-  // console.log(getLargerNumber(3, 8));  // 8
-  // console.log(getLargerNumber(5, 5));  // "Numbers are equal"
+  // console.log(getLargerNumber(3, 8)); // 8
+  // console.log(getLargerNumber(5, 5)); // "Numbers are equal"
 }
 
 {
@@ -793,17 +801,27 @@
   Зверни увагу на порядок перевірок. Якщо почати з найнижчого діапазону,
   умови можуть спрацювати не так, як очікується.
   */
-
-  function getGrade(score) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(getGrade(95));  // "Excellent"
-  // console.log(getGrade(75));  // "Good"
-  // console.log(getGrade(60));  // "Satisfactory"
-  // console.log(getGrade(42));  // "Failed"
+  // function getGrade(score) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   if (score < 0 || score > 100) {
+  //     return 'Invalid score;';
+  //   }
+  //   if (score >= 90) {
+  //     return 'Excellent';
+  //   } else if (score >= 75) {
+  //     return 'Good';
+  //   } else if (score >= 60) {
+  //     return 'Satisfactory';
+  //   } else {
+  //     return 'Failed';
+  //   }
+  // }
+  // console.log(getGrade(95)); // "Excellent"
+  // console.log(getGrade(75)); // "Good"
+  // console.log(getGrade(60)); // "Satisfactory"
+  // console.log(getGrade(42)); // "Failed"
   // console.log(getGrade(110)); // "Invalid score"
-  // console.log(getGrade(-1));  // "Invalid score"
+  // console.log(getGrade(-1)); // "Invalid score"
 }
 
 {
@@ -829,12 +847,21 @@
 
   Не округлюй результат, якщо в цьому немає потреби.
   */
-
-  function calculateDiscount(total) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(calculateDiscount(800));  // 800
+  // function calculateDiscount(total) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   let totalDiscount = 0;
+  //   if (total >= 5000) {
+  //     totalDiscount = 15;
+  //   } else if (total >= 3000) {
+  //     totalDiscount = 10;
+  //   } else if (total >= 1000) {
+  //     totalDiscount = 5;
+  //   }
+  //   const totalDiscountSum = (total * totalDiscount) / 100;
+  //   const totalPrice = total - totalDiscountSum;
+  //   return totalPrice;
+  // }
+  // console.log(calculateDiscount(800)); // 800
   // console.log(calculateDiscount(1000)); // 950
   // console.log(calculateDiscount(3000)); // 2700
   // console.log(calculateDiscount(5000)); // 4250
@@ -860,14 +887,22 @@
 
   Завдяки цьому "UKRAINE", "Ukraine" і "ukraine" повинні працювати однаково.
   */
-
-  function getShippingCost(country) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(getShippingCost("Ukraine")); // 80
-  // console.log(getShippingCost("POLAND"));  // 150
-  // console.log(getShippingCost("France"));  // "Shipping is unavailable"
+  // function getShippingCost(country) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   switch (country.toLowerCase()) {
+  //     case 'ukraine':
+  //       return 80;
+  //     case 'poland':
+  //       return 150;
+  //     case 'germany':
+  //       return 200;
+  //     default:
+  //       return 'Shipping is unavailable';
+  //   }
+  // }
+  // console.log(getShippingCost('Ukraine')); // 80
+  // console.log(getShippingCost('POLAND')); // 150
+  // console.log(getShippingCost('France')); // "Shipping is unavailable"
 }
 
 {
@@ -890,17 +925,34 @@
   - якщо під час ділення b дорівнює 0, поверни "Cannot divide by zero";
   - якщо передано невідомий оператор, поверни "Unknown operator".
   */
-
-  function calculate(a, b, operator) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(calculate(10, 5, "+")); // 15
-  // console.log(calculate(10, 5, "-")); // 5
-  // console.log(calculate(10, 5, "*")); // 50
-  // console.log(calculate(10, 5, "/")); // 2
-  // console.log(calculate(10, 0, "/")); // "Cannot divide by zero"
-  // console.log(calculate(10, 5, "%")); // "Unknown operator"
+  // function calculate(a, b, operator) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   let result;
+  //   const numberA = Number(a);
+  //   const numberB = Number(b);
+  //   switch (operator) {
+  //     case '+':
+  //       return (result = numberA + numberB);
+  //     case '-':
+  //       return (result = numberA - numberB);
+  //     case '*':
+  //       return (result = numberA * numberB);
+  //     case '/':
+  //       if (numberB === 0) {
+  //         return (result = 'Cannot divide by zero');
+  //       } else {
+  //         return (result = numberA / numberB);
+  //       }
+  //     default:
+  //       return (result = 'Unknown operator');
+  //   }
+  // }
+  // console.log(calculate(10, 5, '+')); // 15
+  // console.log(calculate(10, 5, '-')); // 5
+  // console.log(calculate(10, 5, '*')); // 50
+  // console.log(calculate(10, 5, '/')); // 2
+  // console.log(calculate(10, 0, '/')); // "Cannot divide by zero"
+  // console.log(calculate(10, 5, '%')); // "Unknown operator"
 }
 
 {
@@ -922,14 +974,13 @@
   - && для обов'язкового виконання кількох умов;
   - ! для заперечення значення isBlocked.
   */
-
-  function canEnter(isRegistered, hasPaid, isBlocked) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(canEnter(true, true, false));  // true
+  // function canEnter(isRegistered, hasPaid, isBlocked) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   return isRegistered && hasPaid && !isBlocked;
+  // }
+  // console.log(canEnter(true, true, false)); // true
   // console.log(canEnter(true, false, false)); // false
-  // console.log(canEnter(true, true, true));   // false
+  // console.log(canEnter(true, true, true)); // false
   // console.log(canEnter(false, true, false)); // false
 }
 
@@ -950,13 +1001,12 @@
   Використай метод toLowerCase().
   Початковий рядок при цьому не змінюється.
   */
-
-  function normalizeUserName(name) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(normalizeUserName("Anna"));  // "anna"
-  // console.log(normalizeUserName("JAVASCRIPT")); // "javascript"
+  // function normalizeUserName(name) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   return name.toLowerCase();
+  // }
+  // console.log(normalizeUserName('Anna')); // "anna"
+  // console.log(normalizeUserName('JAVASCRIPT')); // "javascript"
 }
 
 {
@@ -975,14 +1025,15 @@
   Не змінюй початкові аргументи — створи нормалізовані значення або відразу
   порівняй результати методів.
   */
-
-  function areWordsEqual(firstWord, secondWord) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(areWordsEqual("JavaScript", "javascript")); // true
-  // console.log(areWordsEqual("Hello", "HELLO"));           // true
-  // console.log(areWordsEqual("Java", "JavaScript"));       // false
+  // function areWordsEqual(firstWord, secondWord) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   const firstWordToLower = firstWord.toLowerCase();
+  //   const secondWordToLower = secondWord.toLowerCase();
+  //   return secondWordToLower === firstWordToLower;
+  // }
+  // console.log(areWordsEqual('JavaScript', 'javascript')); // true
+  // console.log(areWordsEqual('Hello', 'HELLO')); // true
+  // console.log(areWordsEqual('Java', 'JavaScript')); // false
 }
 
 {
@@ -1007,14 +1058,18 @@
 
   Повертай логічне значення, а не текстове повідомлення.
   */
-
-  function checkForSpam(message) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(checkForSpam("You can WIN a new phone!")); // true
-  // console.log(checkForSpam("Get it for FREE"));          // true
-  // console.log(checkForSpam("Hello, how are you?"));      // false
+  // function checkForSpam(message) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   const messageToLower = message.toLowerCase();
+  //   return (
+  //     messageToLower.includes('win') ||
+  //     messageToLower.includes('free') ||
+  //     messageToLower.includes('spam')
+  //   );
+  // }
+  // console.log(checkForSpam('You can WIN a new phone!')); // true
+  // console.log(checkForSpam('Get it for FREE')); // true
+  // console.log(checkForSpam('Hello, how are you?')); // false
 }
 
 {
@@ -1036,15 +1091,27 @@
   - використай toLowerCase() та endsWith();
   - для трьох графічних розширень використай логічне АБО.
   */
-
-  function getFileType(fileName) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(getFileType("photo.JPG"));      // "Image"
-  // console.log(getFileType("document.pdf"));   // "Document"
-  // console.log(getFileType("app.js"));         // "JavaScript file"
-  // console.log(getFileType("archive.zip"));    // "Unknown file type"
+  // function getFileType(fileName) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   const fileNameToLower = fileName.toLowerCase();
+  //   if (
+  //     fileNameToLower.endsWith('.jpg') ||
+  //     fileNameToLower.endsWith('.jpeg') ||
+  //     fileNameToLower.endsWith('.png')
+  //   ) {
+  //     return 'Image';
+  //   } else if (fileNameToLower.endsWith('.pdf')) {
+  //     return 'Document';
+  //   } else if (fileNameToLower.endsWith('.js')) {
+  //     return 'JavaScript file';
+  //   } else {
+  //     return 'Unknown file type';
+  //   }
+  // }
+  // console.log(getFileType('photo.JPG')); // "Image"
+  // console.log(getFileType('document.pdf')); // "Document"
+  // console.log(getFileType('app.js')); // "JavaScript file"
+  // console.log(getFileType('archive.zip')); // "Unknown file type"
 }
 
 {
@@ -1064,14 +1131,13 @@
   Посилання з "http://" не повинно проходити перевірку, навіть якщо далі
   в його тексті зустрічається "https".
   */
-
-  function isSecureUrl(url) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(isSecureUrl("https://example.com")); // true
-  // console.log(isSecureUrl("http://example.com"));  // false
-  // console.log(isSecureUrl("example.com"));         // false
+  // function isSecureUrl(url) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   return url.startsWith('https://');
+  // }
+  // console.log(isSecureUrl('https://example.com')); // true
+  // console.log(isSecureUrl('http://example.com')); // false
+  // console.log(isSecureUrl('example.com')); // false
 }
 
 {
@@ -1094,14 +1160,17 @@
 
   Використай length та slice().
   */
-
-  function shortenText(text, maxLength) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(shortenText("JavaScript is amazing", 10)); // "JavaScr..."
-  // console.log(shortenText("Hello", 10));                 // "Hello"
-  // console.log(shortenText("1234567890", 10));            // "1234567890"
+  // function shortenText(text, maxLength) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   if (text.length > maxLength) {
+  //     return text.slice(0, maxLength - 3) + '...';
+  //   } else {
+  //     return text;
+  //   }
+  // }
+  // console.log(shortenText('JavaScript is amazing', 10)); // "JavaScr..."
+  // console.log(shortenText('Hello', 10)); // "Hello"
+  // console.log(shortenText('1234567890', 10)); // "1234567890111"
 }
 
 {
