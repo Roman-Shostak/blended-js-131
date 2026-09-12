@@ -1191,13 +1191,14 @@
   Не записуй число символів префікса навмання — можеш використати
   "draft_".length.
   */
-
-  function removeDraftPrefix(fileName) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(removeDraftPrefix("draft_article.txt")); // "article.txt"
-  // console.log(removeDraftPrefix("article.txt"));       // "article.txt"
+  // function removeDraftPrefix(fileName) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   const deletedWord = 'draft_';
+  //   const deletedWordLength = deletedWord.length;
+  //   return fileName.startsWith(deletedWord) ? fileName.slice(deletedWordLength) : fileName;
+  // }
+  // console.log(removeDraftPrefix('draft_article.txt')); // "article.txt"
+  // console.log(removeDraftPrefix('article.txt')); // "article.txt"
 }
 
 // =============================================================================
@@ -1224,14 +1225,20 @@
   Пробіл можна додавати перед кожним числом, крім першого, або після кожного,
   крім останнього.
   */
-
-  function makeNumberLine(n) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(makeNumberLine(5)); // "1 2 3 4 5"
-  // console.log(makeNumberLine(1)); // "1"
-  // console.log(makeNumberLine(0)); // ""
+  //   function makeNumberLine(n) {
+  //     // === ТВОЄ РІШЕННЯ ===
+  //     let total = '';
+  //     for (let i = 1; i <= n; i += 1) {
+  //       total += i;
+  //       if (i < n) {
+  //         total += ' ';
+  //       }
+  //     }
+  //     return total;
+  //   }
+  //   console.log(makeNumberLine(5)); // "1 2 3 4 5"
+  //   console.log(makeNumberLine(1)); // "1"
+  //   console.log(makeNumberLine(0)); // ""
 }
 
 {
@@ -1252,12 +1259,15 @@
 
   Якщо n дорівнює 0, результатом має бути просто "Go!".
   */
-
-  function countdown(n) {
-    // === ТВОЄ РІШЕННЯ ===
-  }
-
-  // console.log(countdown(5)); // "5 4 3 2 1 Go!"
+  // function countdown(n) {
+  //   // === ТВОЄ РІШЕННЯ ===
+  //   let finalString = '';
+  //   for (let i = n; i >= 1; i -= 1) {
+  //     finalString += i + ' ';
+  //   }
+  //   return finalString + 'Go!';
+  // }
+  // console.log(countdown(10)); // "5 4 3 2 1 Go!"
   // console.log(countdown(1)); // "1 Go!"
   // console.log(countdown(0)); // "Go!"
 }
@@ -1284,9 +1294,9 @@
     // === ТВОЄ РІШЕННЯ ===
   }
 
-  // console.log(getEvenNumbers(10)); // "2 4 6 8 10"
-  // console.log(getEvenNumbers(7));  // "2 4 6"
-  // console.log(getEvenNumbers(1));  // ""
+  console.log(getEvenNumbers(10)); // "2 4 6 8 10"
+  console.log(getEvenNumbers(7)); // "2 4 6"
+  console.log(getEvenNumbers(1)); // ""
 }
 
 {
